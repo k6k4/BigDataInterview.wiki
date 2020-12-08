@@ -1,3 +1,7 @@
+关注公众号获取答案：
+![BAT笔试面试](http://www.k6k4.com/weixin.png)
+图片打不开==》[点击打开](http://www.k6k4.com/weixin.png)
+
 自我介绍
 
 hr常问的几道面试题
