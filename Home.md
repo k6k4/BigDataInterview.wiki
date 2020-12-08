@@ -29,3 +29,4 @@ Hive order/sort/distribute/cluster by 有什么区别？
 
 关注公众号获取答案：
 ![BAT笔试面试](http://www.k6k4.com/weixin.png)
+图片打不开==》[点击打开](http://www.k6k4.com/weixin.png)
